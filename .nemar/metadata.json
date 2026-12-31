@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatial Attention Decoding using fNIRS During Complex Scene Analysis",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings collected while participants performed spatial attention tasks during complex auditory scene analysis. It supports research on decoding the focus of spatial attention from hemodynamic signals. The data are organized in BIDS format and accompany a published data paper.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired while participants performed a spatial attention task during complex auditory scene analysis. It supports research on decoding the locus of auditory spatial attention from hemodynamic signals. The data are organized in BIDS format and accompany a published data paper.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,20 +21,20 @@
       "term": "spatial attention"
     },
     {
-      "term": "complex scene analysis"
+      "term": "auditory scene analysis"
     },
     {
-      "term": "attention decoding"
+      "term": "neural decoding"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     }
   ],
   "related_identifiers": [
@@ -74,8 +74,28 @@
     ".nirs",
     ".snirf",
     ".tsv",
-    ".txt",
-    ".yml"
+    ".txt"
   ],
-  "source_hash": "87744139bd8322dd4ea2a55de4e0bf984f98bb88d3bb2b508406b55b93a72663"
+  "funding_references": [
+    {
+      "funder_name": "College of Engineering, Boston University (Dean’s Catalyst Award)"
+    },
+    {
+      "funder_name": "American Hearing Research Foundation"
+    },
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "5T32DC013017-03"
+    },
+    {
+      "funder_name": "College of Engineering, Boston University",
+      "award_title": "Dean's Catalyst Award"
+    },
+    {
+      "funder_name": "NSF",
+      "award_number": "2319321"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "source_hash": "95cf32a8c636e3a8612516642ddafe73ee9de46d7018228e92e86b00b18ef1cd"
 }
